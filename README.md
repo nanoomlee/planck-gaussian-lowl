@@ -157,12 +157,14 @@ the EE likelihood.
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{Lee:2026,
-  author        = {Lee, Nanoom},
-  title         = {Compressed Gaussian likelihood for the Planck low-$\ell$ {EE} data},
-  year          = {2026},
-  eprint        = {2606.05166},
-  archivePrefix = {arXiv},
+@article{Lee:2026toh,
+    author = "Lee, Nanoom",
+    title = "{Compressed {\textbackslash}emph{Gaussian} likelihood for the {\textbackslash}textit{Planck} low-$\ell$ data}",
+    eprint = "2606.05166",
+    archivePrefix = "arXiv",
+    primaryClass = "astro-ph.CO",
+    month = "6",
+    year = "2026"
 }
 ```
 
