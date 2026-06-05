@@ -36,8 +36,8 @@ PARAM_LABELS = ['omch2', 'ombh2', 'H0', 'tau', 'ln10As', 'ns']
 
 repo    = 'example_data/'
 f_fid   = repo + 'cl_lensed_0_0.dat'
-f_plus  = lambda i: repo + 'cl_lensed_0_1{}.dat'.format(i)
-f_minus = lambda i: repo + 'cl_lensed_0_2{}.dat'.format(i)
+f_plus  = lambda i: repo + 'cl_lensed_0_2{}.dat'.format(i)
+f_minus = lambda i: repo + 'cl_lensed_0_1{}.dat'.format(i)
 
 # inverse covariance M = diag(1/sigma^2) for TT (2 bins) and EE (6 bins)
 M_diag_TT = 1.0 / TT_SIG**2  # shape (2,)
